@@ -1,0 +1,45 @@
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# ── Virtual Environment ──────────────────────────────────
+.venv/
+venv/
+ENV/
+env/
+
+# ── Environment Variables (contains API keys) ────────────
+.env
+
+# ── IDE / Editor ─────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS files ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Project temp & output ────────────────────────────────
+temp/
+output/
+
+# ── FFmpeg binary (auto-downloaded, ~80 MB) ──────────────
+ffmpeg.exe
+ffmpeg
+
+# ── Whisper model cache ──────────────────────────────────
+*.pt
+
+# ── Pyright ──────────────────────────────────────────────
+pyrightconfig.json
